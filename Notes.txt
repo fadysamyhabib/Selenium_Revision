@@ -2,7 +2,7 @@ What i want to revise:
 *waits & the difference between them
 *one of one when getting locator
 *git
-*cicd
+*ci-cd
 *actions class -> drag and drop, etc...
 *popup dismissal (array of tabs as well)
 *pom xml running
